@@ -358,7 +358,7 @@ def _module_html(group: ModuleGroup) -> str:
     )
 
 
-def _hero_html(now: datetime) -> str:
+def _hero_html() -> str:
     art = _data_uri(HELP_IMAGE_PATH / HERO_IMAGE)
     art_wrap = f'<div class="hero-art-wrap">{_img(art, "hero-art")}</div>' if art else ""
     spark = _img(_data_uri(HELP_ICON_PATH / "chip-spark.svg"), "plaque-icon")
@@ -392,7 +392,7 @@ def _build_help_html() -> str:
         '<!DOCTYPE html><html lang="zh-CN"><head><meta charset="UTF-8">'
         f"<style>{css}</style></head><body><div class=\"acg-canvas\"><div class=\"kusuriya-scroll\">"
         '<div class="brocade-bar"></div>'
-        f"{_hero_html(now)}"
+        f"{_hero_html()}"
         '<div class="lattice-divider"><span class="divider-lead"><i class="divider-dia"></i>'
         "五类指令分卷 · 带 # 或不带 # 均可触发</span>"
         '<span class="petal-dots"><i></i><i></i><i></i><i></i></span></div>'
