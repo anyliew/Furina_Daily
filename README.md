@@ -128,6 +128,11 @@ git clone --depth 1 https://github.com/anyliew/Furina_Daily.git
 
 只读资源随插件分发，在插件目录 `Furina_Daily/Furina_Daily/resource/` 下：`html/`（模板）、`font/`（字体）、`images/`、`svg/`、`mock/`（`日报模拟` 用的本地示例数据），随插件更新而更新。
 
+`日报帮助` 用到的资源单独归档，渲染期全部内联，不联网：
+
+- `images/help/furina-hero.jpg`：帮助图顶部立绘（芙宁娜）
+- `svg/help/`：帮助图分组图标与药丸小图标（Phosphor Duotone / Tabler，已按主题色固化为静态 SVG）
+
 ## 结构
 
 ```
@@ -151,5 +156,6 @@ Furina_Daily/
 - 上游 [`furina-daily`](https://github.com/anyliew/furina-daily) 的模板、字体与数据抓取设计
 - [`vikiboss/60s`](https://github.com/vikiboss/60s) 提供新闻 / 摸鱼 / 热搜数据
 - [`bangumi/api`](https://github.com/bangumi/api) 提供番剧日历
+- [`Phosphor Icons`](https://github.com/phosphor-icons/core) / [`Tabler Icons`](https://github.com/tabler/tabler-icons) 提供帮助图图标（MIT）
 
-> 资源目录中的字体版权请自行确认，商用需替换为可商用字体或取得授权。
+> 资源目录中的字体与立绘版权请自行确认，商用需替换为可商用素材或取得授权。
