@@ -1,1 +1,1 @@
-Furina_Daily_version = "2.1.6"
+Furina_Daily_version = "2.1.7"
